@@ -34,7 +34,7 @@ In this step, the dataset was prepared for analysis and ensured that data had be
 Tools used for the analysis:
 
 * Microsoft SQL Server Management Studio
-* VSCode
+* Microsoft Excel
 * Microsoft Power BI
 
 Cleaning Activities:
